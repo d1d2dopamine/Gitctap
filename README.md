@@ -131,6 +131,8 @@ gitctap create my-project --on github --on codeberg --dry-run
 
 ## Development / Разработка
 
+For the source map and quick checks, see [the project guide](AGENTS.md). Карта проекта и быстрые проверки также описаны в этом файле.
+
 ```sh
 python3 -m unittest discover -s tests -v
 ```
